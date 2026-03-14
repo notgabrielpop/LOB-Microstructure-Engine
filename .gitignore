@@ -1,0 +1,23 @@
+# Compiled C++ binaries
+hft_backtest
+binance_benchmark
+test_main
+lob_research
+lob_tests
+build/
+*.o
+*.dSYM/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Market data (large files)
+data/*.csv
+data/*.zip
+
+# OS
+.DS_Store
+Thumbs.db
